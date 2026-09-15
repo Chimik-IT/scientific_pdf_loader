@@ -65,3 +65,7 @@ pages = [pdf.extract_text(page) for page in pdf.pages]
 ## License
 
 GPL-2.0
+
+---
+
+Part of my GitHub portfolio — see [chimik-it.github.io](https://chimik-it.github.io) for more, or the [profile](https://github.com/Chimik-IT) for other projects.
